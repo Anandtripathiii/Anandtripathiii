@@ -68,50 +68,27 @@
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,mysql,html,css,c,cpp&perline=12&theme=dark" alt="Python, TypeScript, JavaScript, SQL, HTML5, CSS3, C, C++"/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,c,cpp,mysql&perline=12&theme=dark" alt="Python, TypeScript, JavaScript, C, C++, SQL"/>
 
-### AI & GenAI
+### Build
 
-<img src="https://img.shields.io/badge/OpenAI%20API-C084FC?style=for-the-badge&logo=openai&logoColor=050308&labelColor=050308" alt="OpenAI API"/>
-<img src="https://img.shields.io/badge/Claude%20API-E13838?style=for-the-badge&logo=anthropic&logoColor=F8FAFC&labelColor=050308" alt="Claude API"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi,flask,postgres,mongodb,supabase&perline=12&theme=dark" alt="React, Next.js, Tailwind, Node.js, Express, FastAPI, Flask, PostgreSQL, MongoDB, Supabase"/>
+
+### AI & Automation
+
 <img src="https://img.shields.io/badge/RAG-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="RAG"/>
-<img src="https://img.shields.io/badge/Vector%20Embeddings-7C3AED?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Vector Embeddings"/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Prompt Engineering"/>
-<img src="https://img.shields.io/badge/LLM%20Integration-C084FC?style=for-the-badge&logoColor=050308&labelColor=050308" alt="LLM Integration"/>
-<img src="https://img.shields.io/badge/MCP-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="MCP"/>
 <img src="https://img.shields.io/badge/AI%20Agents-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="AI Agents"/>
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,ts&perline=12&theme=dark" alt="React, Next.js, Tailwind CSS, TypeScript"/>
-
-### Backend
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express&perline=12&theme=dark" alt="FastAPI, Flask, Node.js, Express"/>
+<img src="https://img.shields.io/badge/MCP-C084FC?style=for-the-badge&logoColor=050308&labelColor=050308" alt="MCP"/>
+<img src="https://img.shields.io/badge/LLM%20Integration-7C3AED?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="LLM Integration"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Prompt Engineering"/>
 <br/>
-<img src="https://img.shields.io/badge/REST%20APIs-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="REST APIs"/>
-<img src="https://img.shields.io/badge/Gunicorn-7C3AED?style=for-the-badge&logo=gunicorn&logoColor=F8FAFC&labelColor=050308" alt="Gunicorn"/>
-<img src="https://img.shields.io/badge/Streamlit-E13838?style=for-the-badge&logo=streamlit&logoColor=F8FAFC&labelColor=050308" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Playwright-A855F7?style=for-the-badge&logo=playwright&logoColor=F8FAFC&labelColor=050308" alt="Playwright"/>
+<img src="https://img.shields.io/badge/n8n-C084FC?style=for-the-badge&logo=n8n&logoColor=050308&labelColor=050308" alt="n8n"/>
 
-### Automation & Data
+### Tools
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres&perline=12&theme=dark" alt="MongoDB, PostgreSQL"/>
-<br/>
-<img src="https://img.shields.io/badge/Web%20Scraping-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Web Scraping"/>
-<img src="https://img.shields.io/badge/Playwright-E13838?style=for-the-badge&logo=playwright&logoColor=F8FAFC&labelColor=050308" alt="Playwright"/>
-<img src="https://img.shields.io/badge/API%20Integration-C084FC?style=for-the-badge&logoColor=050308&labelColor=050308" alt="API Integration"/>
-<img src="https://img.shields.io/badge/n8n-7C3AED?style=for-the-badge&logo=n8n&logoColor=F8FAFC&labelColor=050308" alt="n8n"/>
-<br/>
-<img src="https://img.shields.io/badge/MySQL-E13838?style=for-the-badge&logo=mysql&logoColor=F8FAFC&labelColor=050308" alt="MySQL"/>
-<img src="https://img.shields.io/badge/ChromaDB-C084FC?style=for-the-badge&logoColor=050308&labelColor=050308" alt="ChromaDB"/>
-<img src="https://img.shields.io/badge/NumPy-A855F7?style=for-the-badge&logo=numpy&logoColor=F8FAFC&labelColor=050308" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Pandas-7C3AED?style=for-the-badge&logo=pandas&logoColor=F8FAFC&labelColor=050308" alt="Pandas"/>
-
-### Tools & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,supabase,linux,vscode,vercel&perline=12&theme=dark" alt="Docker, Git, GitHub, Supabase, Linux, VS Code, Vercel"/>
-<br/>
-<img src="https://img.shields.io/badge/Render-C084FC?style=for-the-badge&logo=render&logoColor=050308&labelColor=050308" alt="Render"/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,vercel&perline=12&theme=dark" alt="Docker, Git, GitHub, Linux, VS Code, Vercel"/>
+<img src="https://img.shields.io/badge/Render-C084FC?style=for-the-badge&logo=render&logoColor=050308&labelColor=050308" alt="Render" height="28"/>
 
 <br/><br/>
 
@@ -147,21 +124,25 @@
 
 </div>
 
-**Software Engineering Intern** &nbsp;·&nbsp; **Nexera** &nbsp;·&nbsp; Remote &nbsp;·&nbsp; `Apr 2026 – Jun 2026`
+**MERN Stack Developer Intern** &nbsp;·&nbsp; **Unified Mentor** &nbsp;·&nbsp; Remote &nbsp;·&nbsp; `Sep 2026 – Nov 2026`
 
-Maintained and debugged a full-stack e-learning platform used by students for video courses, downloadable study material, and a dedicated DSA course. Worked across both frontend and backend alongside the engineering team.
+- Built full-stack apps with REST APIs, JWT login, and responsive UIs, then deployed and documented them
+- Worked in a Git team flow (branches, pull requests, reviews) and wrote reusable React components and Express middleware
 
-- Diagnosed and resolved frontend + backend issues to keep the platform stable for real student users
-- Shipped fixes on a live product — tested features, closed bugs, supported ongoing updates
-- Collaborated with other developers to review changes and plan next tickets
+**Software Engineering Intern** &nbsp;·&nbsp; **Nexera** &nbsp;·&nbsp; Remote &nbsp;·&nbsp; `Jul 2026 – Sep 2026`
 
-<p>
-<img src="https://img.shields.io/badge/Full%20Stack-E13838?style=flat-square&labelColor=050308" alt="Full Stack"/>
-<img src="https://img.shields.io/badge/Debugging-A855F7?style=flat-square&labelColor=050308" alt="Debugging"/>
-<img src="https://img.shields.io/badge/Frontend-C084FC?style=flat-square&labelColor=050308" alt="Frontend"/>
-<img src="https://img.shields.io/badge/Backend-7C3AED?style=flat-square&labelColor=050308" alt="Backend"/>
-<img src="https://img.shields.io/badge/Production%20Support-E13838?style=flat-square&labelColor=050308" alt="Production Support"/>
-</p>
+- Maintained and debugged a live e-learning platform used by students, fixing frontend and backend issues
+- Reproduced user-reported bugs, shipped fixes, and made small UI and API improvements in each release
+
+**AI Prompt Engineering Trainee** &nbsp;·&nbsp; **Ducat RISE × ADGIPS University** &nbsp;·&nbsp; `Jul 2026 – Aug 2026`
+
+- Trained in role prompting, few-shot design, and prompt chaining, then shipped DocMind, CodePilot AI, and NovaChart
+
+**Video Editor** &nbsp;·&nbsp; Freelance &nbsp;·&nbsp; `Jan 2022 – Present`
+
+- 100+ videos edited (reels, vlogs, gaming, cinematic) for YouTube and Instagram clients, from fast cuts to long edits with light motion graphics
+- Tools: DaVinci Resolve, Adobe Premiere Pro, Photoshop, plus 3D animation in Blender
+- Also a Video Editing Intern at Forza Ventures (`Dec 2025 – Feb 2026`)
 
 ---
 
@@ -171,10 +152,13 @@ Maintained and debugged a full-stack e-learning platform used by students for vi
 
 | | Recognition | What |
 | :---: | :--- | :--- |
-| 🏆 | **Finalist · Pitch Tank — Groove'25, DTU** | Pitched a startup transforming home gardening through curated products and professional gardening services. |
-| 🤖 | **Build with India Hackathon** | Built AI-based software solutions as part of Team *Cipher Code*. |
-| 🚁 | **KRMU 54-Hour Offline Hackathon** | Built an obstacle-detection system for autonomous delivery drones using deep-learning real-time object detection and navigation. |
-| 🧠 | **AI Prompt Engineering — Summer Internship Training** | Completed structured training in applied prompt engineering. |
+| 🥈 | **Runner-up × 2** | Two runner-up finishes at hackathons. |
+| 🏆 | **Top 5 · Fintechstico — NSUT** | Built Tax Recon for the Intelligent Tax Reconciliation challenge: GST matching, anomaly detection, and a Claude-powered assistant. |
+| 🚀 | **Finalist · HackIIITD · AzinHack (GGSIPU) · Build with Bharat 4.0** | Shortlisted as a finalist at all three. |
+| 🎤 | **Finalist · Pitch Tank — Groove'25, DTU** | Pitched a startup transforming home gardening through curated products and professional gardening services. |
+| 🚁 | **Top 10 · Hack KRMU 4.0 · KRMU IDEAS 4.0 · Build with India** | At the KRMU 54-hour hackathon, built an obstacle-detection system for delivery drones using deep-learning object detection. |
+| 🎓 | **Microsoft Applied Skills · Udemy bootcamps** | AI research agents (Microsoft), 100 Days of Code Python, and Full-Stack Web Development. |
+| 📣 | **Campus Ambassador · eDC, IIT Delhi** | Event marketing and student outreach. |
 
 </div>
 
