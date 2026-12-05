@@ -68,27 +68,58 @@
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,c,cpp,mysql&perline=12&theme=dark" alt="Python, TypeScript, JavaScript, C, C++, SQL"/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,html,css,c,cpp,mysql&perline=12&theme=dark" alt="Python, TypeScript, JavaScript, HTML5, CSS3, C, C++, SQL"/>
 
-### Build
+### AI & GenAI
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi,flask,postgres,mongodb,supabase&perline=12&theme=dark" alt="React, Next.js, Tailwind, Node.js, Express, FastAPI, Flask, PostgreSQL, MongoDB, Supabase"/>
-
-### AI & Automation
-
-<img src="https://img.shields.io/badge/RAG-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="RAG"/>
-<img src="https://img.shields.io/badge/AI%20Agents-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="AI Agents"/>
-<img src="https://img.shields.io/badge/MCP-C084FC?style=for-the-badge&logoColor=050308&labelColor=050308" alt="MCP"/>
-<img src="https://img.shields.io/badge/LLM%20Integration-7C3AED?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="LLM Integration"/>
+<img src="https://img.shields.io/badge/OpenAI%20API-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="OpenAI API"/>
+<img src="https://img.shields.io/badge/Claude%20API-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Claude API"/>
+<img src="https://img.shields.io/badge/Gemini%20API-C084FC?style=for-the-badge&logoColor=050308&labelColor=050308" alt="Gemini API"/>
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="RAG"/>
+<img src="https://img.shields.io/badge/Vector%20Embeddings-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Vector Embeddings"/>
 <img src="https://img.shields.io/badge/Prompt%20Engineering-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Prompt Engineering"/>
+<img src="https://img.shields.io/badge/LLM%20Integration-C084FC?style=for-the-badge&logoColor=050308&labelColor=050308" alt="LLM Integration"/>
+<img src="https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/MCP-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="MCP"/>
+<img src="https://img.shields.io/badge/Reinforcement%20Learning-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Reinforcement Learning"/>
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&perline=12&theme=dark" alt="React, Next.js, Tailwind CSS"/>
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express&perline=12&theme=dark" alt="FastAPI, Flask, Node.js, Express"/>
 <br/>
-<img src="https://img.shields.io/badge/Playwright-A855F7?style=for-the-badge&logo=playwright&logoColor=F8FAFC&labelColor=050308" alt="Playwright"/>
-<img src="https://img.shields.io/badge/n8n-C084FC?style=for-the-badge&logo=n8n&logoColor=050308&labelColor=050308" alt="n8n"/>
+<img src="https://img.shields.io/badge/REST%20APIs-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/Gunicorn-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Gunicorn"/>
+<img src="https://img.shields.io/badge/Streamlit-C084FC?style=for-the-badge&logoColor=050308&labelColor=050308" alt="Streamlit"/>
 
-### Tools
+### Automation & Data
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,vercel&perline=12&theme=dark" alt="Docker, Git, GitHub, Linux, VS Code, Vercel"/>
-<img src="https://img.shields.io/badge/Render-C084FC?style=for-the-badge&logo=render&logoColor=050308&labelColor=050308" alt="Render" height="28"/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase&perline=12&theme=dark" alt="PostgreSQL, MongoDB, Supabase"/>
+<br/>
+<img src="https://img.shields.io/badge/Web%20Scraping-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Web Scraping"/>
+<img src="https://img.shields.io/badge/Playwright-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Playwright"/>
+<img src="https://img.shields.io/badge/API%20Integration-C084FC?style=for-the-badge&logoColor=050308&labelColor=050308" alt="API Integration"/>
+<img src="https://img.shields.io/badge/n8n-7C3AED?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="n8n"/>
+<img src="https://img.shields.io/badge/ChromaDB-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="ChromaDB"/>
+<img src="https://img.shields.io/badge/FAISS-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="FAISS"/>
+<img src="https://img.shields.io/badge/NumPy-C084FC?style=for-the-badge&logoColor=050308&labelColor=050308" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-7C3AED?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Pandas"/>
+<img src="https://img.shields.io/badge/scikit--learn-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="scikit-learn"/>
+
+### Tools & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,vercel,postman&perline=12&theme=dark" alt="Docker, Git, GitHub, Linux, VS Code, Vercel, Postman"/>
+<br/>
+<img src="https://img.shields.io/badge/Render-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Render"/>
+
+### Creative
+
+<img src="https://skillicons.dev/icons?i=pr,ae,ps,ai,blender,figma&perline=12&theme=dark" alt="Premiere Pro, After Effects, Photoshop, Illustrator, Blender, Figma"/>
+<br/>
+<img src="https://img.shields.io/badge/DaVinci%20Resolve-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="DaVinci Resolve"/>
 
 <br/><br/>
 
