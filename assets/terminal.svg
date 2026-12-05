@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400" role="img" aria-label="whoami — Anand Tripathi">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" aria-label="whoami — Anand Tripathi">
 <style>
   .mono { font-family: ui-monospace, Menlo, Consolas, monospace; }
+  .sans { font-family: -apple-system, 'Segoe UI', Helvetica, sans-serif; }
+  .nameGlow { animation: nameGlow 3s ease-in-out infinite; }
+  @keyframes nameGlow { 0%,100% { opacity: .45; } 50% { opacity: .95; } }
   .blink { animation: blink 1s steps(1) infinite; }
   @keyframes blink { 50% { opacity: 0; } }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
@@ -35,10 +38,13 @@
     <stop offset="0" stop-color="#A855F7" stop-opacity=".4"/>
     <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
   </radialGradient>
+  <filter id="glow" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="nameSoft" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+  <linearGradient id="nameGrad" x1="0" x2="1"><stop offset="0" stop-color="#F8FAFC"/><stop offset=".55" stop-color="#C084FC"/><stop offset="1" stop-color="#E9D5FF"/></linearGradient>
 </defs>
 
 <!-- Window chrome -->
-<rect x="4" y="4" width="992" height="392" rx="14" fill="url(#win)" stroke="url(#brd)" stroke-width="2"/>
+<rect x="4" y="4" width="992" height="472" rx="14" fill="url(#win)" stroke="url(#brd)" stroke-width="2"/>
 <rect x="4" y="4" width="992" height="34" rx="14" fill="#1a0a2e"/>
 <rect x="4" y="30" width="992" height="8" fill="#1a0a2e"/>
 <circle cx="26" cy="21" r="6" fill="#E13838"/>
@@ -52,7 +58,7 @@
 </text>
 
 <!-- Pixel avatar panel on the left (user-provided image) -->
-<g transform="translate(42,96)">
+<g transform="translate(42,120)">
   <rect x="-6" y="-4" width="168" height="238" rx="10" fill="url(#aglow)"/>
   <rect x="-6" y="-4" width="168" height="238" rx="10" fill="none" stroke="#4C1D95" stroke-width="1" stroke-opacity=".6"/>
   <g fill="#A855F7">
@@ -71,22 +77,69 @@
 
 <!-- Info columns -->
 <g class="mono" font-size="14">
-  <text x="230" y="110" fill="#A855F7">Anand Tripathi</text>
-  <text x="230" y="128" fill="#4C1D95">————————————————————————————————————————</text>
+  <!-- Name: glowing, like the hero -->
+  <text x="230" y="116" class="sans nameGlow" font-size="26" font-weight="900" letter-spacing="1" fill="#A855F7" filter="url(#nameSoft)">Anand Tripathi</text>
+  <text x="230" y="116" class="sans" font-size="26" font-weight="900" letter-spacing="1" fill="url(#nameGrad)">Anand Tripathi</text>
+  <text x="230" y="138" fill="#4C1D95">————————————————————————————————————————</text>
 
-  <text x="230" y="150" fill="#E13838">Role     </text><text x="340" y="150" fill="#F8FAFC">· Software Engineer · AI / ML · Full-Stack</text>
-  <text x="230" y="170" fill="#E13838">Mail     </text><text x="340" y="170" fill="#F8FAFC">· anandtripathiiiofficial@gmail.com</text>
-  <text x="230" y="190" fill="#E13838">Site     </text><text x="340" y="190" fill="#F8FAFC">· anand-ouiii.vercel.app</text>
-  <text x="230" y="210" fill="#E13838">Degree   </text><text x="340" y="210" fill="#F8FAFC">· B.Tech CSE · ADGIPS, GGSIPU (2024 – 2028)</text>
-  <text x="230" y="230" fill="#E13838">Base     </text><text x="340" y="230" fill="#F8FAFC">· Delhi, India</text>
-  <text x="230" y="250" fill="#E13838">Shell    </text><text x="340" y="250" fill="#F8FAFC">· Python · JavaScript · C / C++ · SQL</text>
-  <text x="230" y="270" fill="#E13838">Stack    </text><text x="340" y="270" fill="#F8FAFC">· FastAPI · Flask · Next.js · Node.js · Postgres</text>
-  <text x="230" y="290" fill="#E13838">AI       </text><text x="340" y="290" fill="#F8FAFC">· RAG · FAISS · ChromaDB · Gemini · OpenAI</text>
-  <text x="230" y="310" fill="#E13838">Status   </text><text x="340" y="310" fill="#F8FAFC">· Building · Shipping · Open to SDE &amp; AI roles</text>
+  <text x="230" y="162" fill="#E13838">Role     </text><text x="340" y="162" fill="#F8FAFC">· AI/ML Software Engineer · Video Editor</text>
+
+  <!-- Mail: highlighted -->
+  <text x="230" y="184" fill="#E13838">Mail     </text>
+  <text x="340" y="184" fill="#F8FAFC">·</text>
+  <rect x="354" y="169" width="293" height="22" rx="6" fill="#A855F7" fill-opacity=".2" stroke="#C084FC" stroke-opacity=".8" filter="url(#glow)"/>
+  <text x="362" y="184" textLength="277" lengthAdjust="spacing" fill="#F3E8FF" font-weight="700">anandtripathiiiofficial@gmail.com</text>
+
+  <text x="230" y="206" fill="#E13838">Site     </text><text x="340" y="206" fill="#F8FAFC">· anand-ouiii.vercel.app</text>
+  <text x="230" y="228" fill="#E13838">Degree   </text><text x="340" y="228" fill="#F8FAFC">· B.Tech CSE · ADGIPS, GGSIPU (2024 – 2028)</text>
+  <text x="230" y="250" fill="#E13838">Base     </text><text x="340" y="250" fill="#F8FAFC">· Delhi, India</text>
+  <text x="230" y="272" fill="#E13838">Shell    </text><text x="340" y="272" fill="#F8FAFC">· Python · JavaScript · C / C++ · SQL</text>
+  <text x="230" y="294" fill="#E13838">Stack    </text><text x="340" y="294" fill="#F8FAFC">· FastAPI · Flask · MCP · Docker · Postgres</text>
+  <text x="230" y="316" fill="#E13838">AI       </text><text x="340" y="316" fill="#F8FAFC">· RAG · FAISS · ChromaDB · Gemini · OpenAI · Claude</text>
+
+  <!-- Commits: highlighted, refreshed daily by tools/terminal_stats.py -->
+  <text x="230" y="338" fill="#E13838">Commits  </text>
+  <!--COMMITS-->
+<text x="340" y="338" fill="#F8FAFC">·</text>
+<rect x="354" y="323" width="251" height="22" rx="6" fill="#E13838" fill-opacity=".16" stroke="#E13838" stroke-opacity=".8" filter="url(#glow)"/>
+<text x="362" y="338" textLength="235" lengthAdjust="spacing" fill="#F8FAFC"><tspan fill="#FFC9C9" font-weight="700">355</tspan> last year · <tspan fill="#FFC9C9" font-weight="700">355</tspan> all time</text>
+<!--/COMMITS-->
+  <!-- Langs: bar graph, refreshed daily by tools/terminal_stats.py -->
+  <text x="230" y="360" fill="#E13838">Langs    </text>
+  <!--LANGS-->
+<clipPath id="langClip"><rect x="340" y="350" width="600" height="10" rx="5"/></clipPath>
+<g clip-path="url(#langClip)">
+<rect x="340.0" y="350" width="180.9" height="10" fill="#3178C6"/>
+<rect x="340.0" y="350" width="1.5" height="10" fill="#050308"/>
+<rect x="520.4" y="350" width="153.1" height="10" fill="#E34C26"/>
+<rect x="520.4" y="350" width="1.5" height="10" fill="#050308"/>
+<rect x="673.0" y="350" width="152.0" height="10" fill="#3572A5"/>
+<rect x="673.0" y="350" width="1.5" height="10" fill="#050308"/>
+<rect x="824.5" y="350" width="66.4" height="10" fill="#F1E05A"/>
+<rect x="824.5" y="350" width="1.5" height="10" fill="#050308"/>
+<rect x="890.4" y="350" width="39.5" height="10" fill="#8B5CF6"/>
+<rect x="890.4" y="350" width="1.5" height="10" fill="#050308"/>
+<rect x="929.3" y="350" width="11.2" height="10" fill="#6E7681"/>
+<rect x="929.3" y="350" width="1.5" height="10" fill="#050308"/>
+</g>
+<circle cx="344.0" cy="378" r="4" fill="#3178C6"/>
+<text x="354.0" y="382" font-size="11" fill="#C084FC">TypeScript 30%</text>
+<circle cx="466.4" cy="378" r="4" fill="#E34C26"/>
+<text x="476.4" y="382" font-size="11" fill="#C084FC">HTML 25%</text>
+<circle cx="549.2" cy="378" r="4" fill="#3572A5"/>
+<text x="559.2" y="382" font-size="11" fill="#C084FC">Python 25%</text>
+<circle cx="645.2" cy="378" r="4" fill="#F1E05A"/>
+<text x="655.2" y="382" font-size="11" fill="#C084FC">JavaScript 11%</text>
+<circle cx="767.6" cy="378" r="4" fill="#8B5CF6"/>
+<text x="777.6" y="382" font-size="11" fill="#C084FC">CSS 6%</text>
+<circle cx="837.2" cy="378" r="4" fill="#6E7681"/>
+<text x="847.2" y="382" font-size="11" fill="#C084FC">Other 2%</text>
+<!--/LANGS-->
+  <text x="230" y="406" fill="#E13838">Status   </text><text x="340" y="406" fill="#F8FAFC">· Building · Shipping · Open to AI Engineer internships</text>
 </g>
 
 <!-- Palette strip -->
-<g transform="translate(230,330)">
+<g transform="translate(230,426)">
   <rect x="0"   y="0" width="24" height="12" fill="#F8FAFC"/>
   <rect x="26"  y="0" width="24" height="12" fill="#C084FC"/>
   <rect x="52"  y="0" width="24" height="12" fill="#A855F7"/>
@@ -98,8 +151,8 @@
   <rect x="208" y="0" width="24" height="12" fill="#050308"/>
 </g>
 
-<text x="230" y="362" class="mono" font-size="14" fill="#F8FAFC">
+<text x="230" y="460" class="mono" font-size="14" fill="#F8FAFC">
   <tspan fill="#E13838">anand@portfolio</tspan><tspan fill="#7C3AED"> ~ </tspan><tspan fill="#E13838">$</tspan><tspan fill="#F8FAFC"> _ </tspan>
 </text>
-<rect x="348" y="349" width="10" height="16" fill="#A855F7" class="blink"/>
+<rect x="348" y="447" width="10" height="16" fill="#A855F7" class="blink"/>
 </svg>

@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - tools/profile.py
+      - tools/terminal_stats.py
       - .github/workflows/live-profile.yml
 
 permissions:
@@ -32,9 +33,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/profile.py ${{ github.repository_owner }}
 
+      - name: Refresh terminal card (commits + languages)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/terminal_stats.py ${{ github.repository_owner }}
+
       - name: Commit if changed
         run: |
-          git add metrics
+          git add metrics assets/terminal.svg
           if git diff --cached --quiet; then
             echo "Nothing changed"
             exit 0

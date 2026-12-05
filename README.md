@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Anand Tripathi — Software Engineer, AI/ML Engineer, Full-Stack Developer"/>
+<img src="./assets/hero.svg" width="100%" alt="Anand Tripathi — AI/ML Software Engineer, GenAI and RAG developer, Video Editor"/>
 
 <br/>
 
@@ -47,18 +47,18 @@
 
 <br/>
 
+<a href="https://github.com/Anandtripathiii/chargeevsetu"><img src="./assets/project-chargeevsetu.svg" width="49%" alt="ChargeEVSetu"/></a>
+<a href="https://fleetflow-8x7h.onrender.com"><img src="./assets/project-fleetflow.svg" width="49%" alt="FleetFlow"/></a>
+
 <a href="https://github.com/Anandtripathiii/Docmind-AI"><img src="./assets/project-docmind.svg" width="49%" alt="DocMind AI"/></a>
 <a href="https://github.com/Anandtripathiii/CodePilot-AI"><img src="./assets/project-codepilot.svg" width="49%" alt="CodePilot AI"/></a>
 
-<a href="https://github.com/Anandtripathiii/NovaChart-SupportAI"><img src="./assets/project-novachart.svg" width="49%" alt="NovaChart SupportAI"/></a>
-<a href="https://github.com/Anandtripathiii/Export-Automation"><img src="./assets/project-export.svg" width="49%" alt="Export-Automation"/></a>
-
-<a href="https://fleetflow-8x7h.onrender.com"><img src="./assets/project-fleetflow.svg" width="49%" alt="FleetFlow"/></a>
 <a href="https://safher-ai.vercel.app"><img src="./assets/project-safeher.svg" width="49%" alt="SafeHer AI"/></a>
+<a href="https://github.com/Anandtripathiii/tax_recon"><img src="./assets/project-taxrecon.svg" width="49%" alt="Tax Recon"/></a>
 
 <br/><br/>
 
-<a href="https://github.com/Anandtripathiii/chargeevsetu"><img src="./assets/project-chargeevsetu.svg" width="100%" alt="ChargeEVSetu — featured Techfest IIT Bombay project"/></a>
+<a href="https://github.com/Anandtripathiii/cloud-keepalive-mcp"><img src="./assets/project-cloudkeepalive.svg" width="100%" alt="CloudKeepAlive, an open-source MCP server that keeps free-tier apps awake"/></a>
 
 <br/><br/>
 
@@ -78,6 +78,8 @@
 <img src="https://img.shields.io/badge/Vector%20Embeddings-7C3AED?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Vector Embeddings"/>
 <img src="https://img.shields.io/badge/Prompt%20Engineering-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="Prompt Engineering"/>
 <img src="https://img.shields.io/badge/LLM%20Integration-C084FC?style=for-the-badge&logoColor=050308&labelColor=050308" alt="LLM Integration"/>
+<img src="https://img.shields.io/badge/MCP-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="MCP"/>
+<img src="https://img.shields.io/badge/AI%20Agents-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="AI Agents"/>
 
 ### Backend
 
