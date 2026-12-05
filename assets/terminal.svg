@@ -82,7 +82,7 @@
   <text x="230" y="116" class="sans" font-size="26" font-weight="900" letter-spacing="1" fill="url(#nameGrad)">Anand Tripathi</text>
   <text x="230" y="138" fill="#4C1D95">————————————————————————————————————————</text>
 
-  <text x="230" y="162" fill="#E13838">Role     </text><text x="340" y="162" fill="#F8FAFC">· AI/ML Software Engineer · Video Editor</text>
+  <text x="230" y="162" fill="#E13838">Role     </text><text x="340" y="162" fill="#F8FAFC">· AI Engineer · Full Stack Developer · Video Editor</text>
 
   <!-- Mail: highlighted -->
   <text x="230" y="184" fill="#E13838">Mail     </text>
@@ -93,9 +93,9 @@
   <text x="230" y="206" fill="#E13838">Site     </text><text x="340" y="206" fill="#F8FAFC">· anand-ouiii.vercel.app</text>
   <text x="230" y="228" fill="#E13838">Degree   </text><text x="340" y="228" fill="#F8FAFC">· B.Tech CSE · ADGIPS, GGSIPU (2024 – 2028)</text>
   <text x="230" y="250" fill="#E13838">Base     </text><text x="340" y="250" fill="#F8FAFC">· Delhi, India</text>
-  <text x="230" y="272" fill="#E13838">Shell    </text><text x="340" y="272" fill="#F8FAFC">· Python · JavaScript · C / C++ · SQL</text>
-  <text x="230" y="294" fill="#E13838">Stack    </text><text x="340" y="294" fill="#F8FAFC">· FastAPI · Flask · MCP · Docker · Postgres</text>
-  <text x="230" y="316" fill="#E13838">AI       </text><text x="340" y="316" fill="#F8FAFC">· RAG · FAISS · ChromaDB · Gemini · OpenAI · Claude</text>
+  <text x="230" y="272" fill="#E13838">Shell    </text><text x="340" y="272" fill="#F8FAFC">· Python · TypeScript · JavaScript · C / C++ · SQL</text>
+  <text x="230" y="294" fill="#E13838">Stack    </text><text x="340" y="294" fill="#F8FAFC">· FastAPI · Flask · React · Next.js · Node.js · Supabase · Docker</text>
+  <text x="230" y="316" fill="#E13838">AI       </text><text x="340" y="316" fill="#F8FAFC">· RAG · AI Agents · MCP · FAISS · ChromaDB · Gemini · OpenAI · Claude</text>
 
   <!-- Commits: highlighted, refreshed daily by tools/terminal_stats.py -->
   <text x="230" y="338" fill="#E13838">Commits  </text>

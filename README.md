@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Anand Tripathi — AI/ML Software Engineer, GenAI and RAG developer, Video Editor"/>
+<img src="./assets/hero.svg" width="100%" alt="Anand Tripathi — AI Engineer, Full Stack Developer, Video Editor"/>
 
 <br/>
 
@@ -68,7 +68,7 @@
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=py,js,mysql,html,css,c,cpp&perline=12&theme=dark" alt="Python, JavaScript, SQL, HTML5, CSS3, C, C++"/>
+<img src="https://skillicons.dev/icons?i=py,ts,js,mysql,html,css,c,cpp&perline=12&theme=dark" alt="Python, TypeScript, JavaScript, SQL, HTML5, CSS3, C, C++"/>
 
 ### AI & GenAI
 
@@ -81,9 +81,13 @@
 <img src="https://img.shields.io/badge/MCP-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="MCP"/>
 <img src="https://img.shields.io/badge/AI%20Agents-E13838?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="AI Agents"/>
 
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,ts&perline=12&theme=dark" alt="React, Next.js, Tailwind CSS, TypeScript"/>
+
 ### Backend
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask&perline=12&theme=dark" alt="FastAPI, Flask"/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express&perline=12&theme=dark" alt="FastAPI, Flask, Node.js, Express"/>
 <br/>
 <img src="https://img.shields.io/badge/REST%20APIs-A855F7?style=for-the-badge&logoColor=F8FAFC&labelColor=050308" alt="REST APIs"/>
 <img src="https://img.shields.io/badge/Gunicorn-7C3AED?style=for-the-badge&logo=gunicorn&logoColor=F8FAFC&labelColor=050308" alt="Gunicorn"/>
