@@ -82,26 +82,26 @@
 
 <g transform="translate(290,0)">
   <text x="0" y="94" class="sans" font-size="24" font-weight="900" fill="#F8FAFC">Shipping AI products you can actually trust.</text>
-  <text x="0" y="128" class="sans" font-size="13" fill="#C084FC">B.Tech CSE at ADGIPS (GGSIPU). I design and deploy end-to-end</text>
-  <text x="0" y="146" class="sans" font-size="13" fill="#C084FC">AI systems — RAG pipelines, multi-LLM orchestration, hardened</text>
-  <text x="0" y="164" class="sans" font-size="13" fill="#C084FC">FastAPI / Flask backends with per-session isolation, rate</text>
-  <text x="0" y="182" class="sans" font-size="13" fill="#C084FC">limiting, and quote-verified answers against the source.</text>
+  <text x="0" y="128" class="sans" font-size="13" fill="#C084FC">B.Tech CSE at ADGIPS (GGSIPU). I design and ship end-to-end</text>
+  <text x="0" y="146" class="sans" font-size="13" fill="#C084FC">AI systems: RAG apps, AI agents, MCP tools, and the full-stack</text>
+  <text x="0" y="164" class="sans" font-size="13" fill="#C084FC">products around them. I also edit videos, from fast reels to</text>
+  <text x="0" y="182" class="sans" font-size="13" fill="#C084FC">long cinematic cuts, using DaVinci Resolve and Premiere Pro.</text>
 
   <g transform="translate(0,206)" class="mono" font-size="11">
     <g>
       <rect width="320" height="30" rx="8" fill="#140824" stroke="#4C1D95"/>
       <circle cx="18" cy="15" r="4" fill="#E13838" class="pulse"/>
-      <text x="30" y="19" fill="#F8FAFC">CORE  <tspan fill="#7C3AED">· software · applied AI · full-stack</tspan></text>
+      <text x="30" y="19" fill="#F8FAFC">CORE  <tspan fill="#7C3AED">· AI engineer · full-stack · video</tspan></text>
     </g>
     <g transform="translate(330,0)">
       <rect width="320" height="30" rx="8" fill="#140824" stroke="#4C1D95"/>
       <circle cx="18" cy="15" r="4" fill="#A855F7"/>
-      <text x="30" y="19" fill="#F8FAFC">DNA   <tspan fill="#7C3AED">· reliability · prompts · guardrails</tspan></text>
+      <text x="30" y="19" fill="#F8FAFC">DNA   <tspan fill="#7C3AED">· reliability · agents · guardrails</tspan></text>
     </g>
     <g transform="translate(0,42)">
       <rect width="320" height="30" rx="8" fill="#140824" stroke="#4C1D95"/>
       <circle cx="18" cy="15" r="4" fill="#E13838"/>
-      <text x="30" y="19" fill="#F8FAFC">OPEN  <tspan fill="#7C3AED">· SDE · AI / ML internships · OSS</tspan></text>
+      <text x="30" y="19" fill="#F8FAFC">OPEN  <tspan fill="#7C3AED">· AI Engineer internships · OSS</tspan></text>
     </g>
     <g transform="translate(330,42)">
       <rect width="320" height="30" rx="8" fill="#140824" stroke="#4C1D95"/>
