@@ -47,6 +47,10 @@
 
 <br/>
 
+<a href="https://github.com/Anandtripathiii/cloud-keepalive-mcp"><img src="./assets/project-cloudkeepalive.svg" width="100%" alt="CloudKeepAlive, an open-source MCP server that keeps free-tier apps awake"/></a>
+
+<br/>
+
 <a href="https://github.com/Anandtripathiii/chargeevsetu"><img src="./assets/project-chargeevsetu.svg" width="49%" alt="ChargeEVSetu"/></a>
 <a href="https://fleetflow-8x7h.onrender.com"><img src="./assets/project-fleetflow.svg" width="49%" alt="FleetFlow"/></a>
 
@@ -55,10 +59,6 @@
 
 <a href="https://safher-ai.vercel.app"><img src="./assets/project-safeher.svg" width="49%" alt="SafeHer AI"/></a>
 <a href="https://github.com/Anandtripathiii/tax_recon"><img src="./assets/project-taxrecon.svg" width="49%" alt="Tax Recon"/></a>
-
-<br/><br/>
-
-<a href="https://github.com/Anandtripathiii/cloud-keepalive-mcp"><img src="./assets/project-cloudkeepalive.svg" width="100%" alt="CloudKeepAlive, an open-source MCP server that keeps free-tier apps awake"/></a>
 
 <br/><br/>
 

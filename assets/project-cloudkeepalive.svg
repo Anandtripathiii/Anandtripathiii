@@ -18,7 +18,7 @@
 <rect x="2" y="2" width="996" height="356" rx="18" fill="none" stroke="#4C1D95" stroke-width="1.4"/>
 <rect x="2" y="2" width="996" height="356" rx="18" fill="none" stroke="url(#brd)" stroke-width="2.4" stroke-dasharray="24 14"><animate attributeName="stroke-dashoffset" from="0" to="-38" dur="2s" repeatCount="indefinite"/></rect>
 
-<g transform="translate(32,30)"><rect width="12" height="14" fill="#E13838"/><text x="22" y="12" class="mono" font-size="10" letter-spacing="3" fill="#C084FC">[ 07 ] · FEATURED · CLOUDKEEPALIVE-MCP</text></g>
+<g transform="translate(32,30)"><rect width="12" height="14" fill="#E13838"/><text x="22" y="12" class="mono" font-size="10" letter-spacing="3" fill="#C084FC">[ 01 ] · FEATURED · CLOUDKEEPALIVE-MCP</text></g>
 <g transform="translate(32,56)">
   <rect width="124" height="22" rx="4" fill="#991B1B"/><text x="62" y="15" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.6" fill="#F8FAFC">MCP SERVER · CLI</text>
   <rect x="134" width="60" height="22" rx="4" fill="#1a0a2e" stroke="#4C1D95"/><text x="164" y="15" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.6" fill="#A855F7">PYPI</text>
