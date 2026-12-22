@@ -17,7 +17,7 @@
 <text x="22" y="12" class="mono" font-size="10" letter-spacing="3" fill="#C084FC">[ 05 ] · CONTRIBUTION CITY</text>
 </g>
 <g transform="translate(640,50)" class="sans">
-<text x="320" y="60" text-anchor="end" font-size="56" font-weight="900" fill="#A855F7">466</text>
+<text x="320" y="60" text-anchor="end" font-size="56" font-weight="900" fill="#A855F7">467</text>
 <text x="320" y="86" text-anchor="end" class="mono" font-size="10" letter-spacing="4" fill="#C084FC">CONTRIBUTIONS · LAST 12 MONTHS</text>
 </g>
 <text x="640" y="170" class="mono" font-size="11" letter-spacing="3" fill="#7C3AED">CURRENT STREAK</text>
